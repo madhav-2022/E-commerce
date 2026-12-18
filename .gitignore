@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+commerce.sqlite3
+commerce.sqlite3-shm
+commerce.sqlite3-wal
+.DS_Store
